@@ -1,0 +1,8 @@
+{
+  "name": "Remix SCA — Sistema de Control de Asistencia",
+  "description": "Plataforma digital automatizada para identificación, validación, registro y seguimiento de asistencia estudiantil con control por roles, gestión de incidencias y reportes en tiempo real.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
